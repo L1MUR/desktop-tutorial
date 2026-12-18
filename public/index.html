@@ -1,0 +1,61 @@
+<!doctype html><html lang="ru"><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>Для Валерии ♡</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#662430;background:#f8dfd8;background-image:linear-gradient(90deg,#fff5 50%,transparent 50%),linear-gradient(#fff5 50%,transparent 50%);background-size:44px 44px;display:grid;place-items:center;min-height:100svh;padding:20px 13px;font:17px/1.5 system-ui}
+main{width:min(100%,550px);text-align:center;background:#fffbef;border-radius:8px;outline:1px dashed #df998f;outline-offset:-12px;padding:38px 26px;box-shadow:0 12px 45px #83283320;position:relative}
+small{font:bold 11px Arial;letter-spacing:3px;color:#a33947}h1{font:italic  normal clamp(39px,8vw,60px)/1.04 Georgia,serif;margin:20px 0 12px;letter-spacing:-1.6px}
+svg{width:min(95%,355px);display:block;margin:auto;overflow:visible}
+p{max-width:375px;margin:14px auto 23px}button,a,input,textarea{font:inherit;color:inherit}button,a{cursor:pointer}button,.cta{border:none;background:#ae283e;color:white;font-weight:600;display:inline-block;text-decoration:none;padding:15px 32px;border-radius:40px;box-shadow:0 4px #79192e;transition:.2s}
+button:hover,.cta:hover{transform:translateY(-3px)}footer{margin-top:27px;font:italic 21px Georgia}section{animation:appear .55s ease-out}section[hidden]{display:none}
+@keyframes appear{from{opacity:0;transform:translateY(12px)}}@keyframes floatUp{50%{transform:translateY(-6px)}}g.love{animation:floatUp 3s infinite}
+.choice{background:#ffede5;color:#842a39;box-shadow:none;border:1px solid #e8a698;border-radius:16px;display:block;margin:12px auto;width:min(100%,360px);padding:16px;font:bold 24px Georgia}.choice span{display:block;font:15px system-ui;margin-top:6px}
+.plain{background:none;box-shadow:none;color:#903445;font:15px system-ui;text-decoration:underline;padding:14px}
+textarea{width:100%;padding:14px;background:#fff6ec;border:1px solid #daa;border-radius:12px;resize:vertical;margin:9px auto 16px}aside{font-size:14px;margin:18px auto 0;max-width:335px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<main><small>ИВАН &nbsp; ♥ &nbsp; ВАЛЕРИИ</small>
+<section><h1>Лера, тебе письмо!</h1>
+<svg viewBox="0 0 360 262" fill="#fff9e9" stroke="#572d32" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-label="Два кота выглядывают из розового конверта">
+<defs><path id="heart" d="M0 10C-31 -9 -9 -23 0 -11C10 -24 29 -8 0 10Z" fill="#ca3448" stroke="none"/>
+<g id="cat"><path d="M-51 26Q-62 8 -49 -14L-46 -54Q-45 -61 -16 -37Q0 -41 17 -36Q47 -59 47 -51L49 -13Q65 15 45 32Q0 58 -51 26Z"/>
+<path d="M-40 -27L-39 -42L-27 -33M28 -32L40 -41L41 -24" fill="#eb968d" stroke="none"/>
+<path d="M-22 0q6 -9 12 0M10 0q6 -9 12 0M-8 9Q-4 16 0 8Q5 16 9 9M-2 6h4M-39 9l-21 -3M-39 15l-19 4M39 9l21 -3M39 15l19 4" fill="none"/>
+<path d="M-28 9h6M22 9h6" stroke="#ef918a" stroke-width="7"/></g></defs>
+<ellipse cx="180" cy="242" rx="136" ry="9" stroke="none" fill="#eddacd"/>
+<path d="M51 111L180 26L309 111V234H51Z" fill="#e58a89"/>
+<use href="#cat" transform="translate(126 92)rotate(-10)"/><use href="#cat" transform="translate(235 92)rotate(10)" fill="#f3b779"/>
+<rect x="50" y="111" width="260" height="128" rx="7" fill="#f9b9b3"/>
+<path d="M53 236L156 165H203L307 236" fill="#ffd1c2"/>
+<path d="M51 114L171 189Q180 194 189 189L309 114" fill="#ffdbcf"/>
+<circle cx="180" cy="184" r="24" fill="#fff4dd"/><use href="#heart" transform="translate(180 187)"/>
+<g fill="#fff9e9"><rect x="85" y="101" width="25" height="27" rx="12"/><rect x="140" y="104" width="25" height="27" rx="12"/></g><g fill="#f3b779"><rect x="198" y="104" width="25" height="27" rx="12"/><rect x="251" y="101" width="25" height="27" rx="12"/></g>
+<g class="love"><use href="#heart" transform="translate(179 23)scale(.85)"/><use href="#heart" transform="translate(40 73)rotate(-20)scale(.65)"/><use href="#heart" transform="translate(318 58)rotate(22)scale(.55)"/></g>
+<path d="M23 144v16m-8 -8h16M333 127v16m-8 -8h16" stroke="#d59447"/></svg>
+<p>Я немного волнуюсь, поэтому попросил этих двоих передать тебе кое-что.</p>
+<button onclick="show(1)">Открыть письмо &nbsp; ♡</button><footer>С теплом, Иван</footer></section>
+<section hidden><h1>Лера, ты мне<br>нравишься.</h1><p>И я хочу позвать тебя на свидание. Как насчёт вечера вдвоём?</p>
+<button class="choice" onclick="choose(0)">Вкусный ужин<span>Торжественно обещаю делиться десертом.</span></button>
+<button class="choice" onclick="choose(1)">Кино вдвоём<span>Если будет страшно, я возьму тебя за руку. Вдруг мне полегчает?</span></button>
+<button class="plain" onclick="choose(2)">Давай в другой раз</button></section>
+<section hidden><h1 id="heading"></h1><p id="note"></p>
+<label for="reply">Твой ответ Ивану</label><textarea rows="4" id="reply"></textarea>
+<a class="cta" id="vk" target="_blank" rel="noopener">Скопировать и открыть VK ↗</a>
+<aside id="status" aria-live="polite"></aside><aside>Если чат не открылся, зайди в <a href="https://vk.ru/whatthename" target="_blank" rel="noopener">профиль Ивана</a> и нажми «Написать».</aside>
+<button class="plain" onclick="show(1)">Изменить выбор</button></section></main>
+<script>
+const $=id=>document.getElementById(id)
+function show(n){document.querySelectorAll('section').forEach((el,i)=>el.hidden=i!==n)}
+function choose(i){
+$('heading').textContent=['Идём на ужин!','Идём в кино!','Всё хорошо ♡'][i]
+$('note').textContent=i===2?'Спасибо, что прочитала письмо. Можешь ответить своими словами.':'Добавь, когда тебе удобно. Остальное беру на себя.'
+$('reply').value=['Ваня, давай на ужин! И я запомнила про десерт 😉','Ваня, я за кино! За руку тоже можно 😊','Ваня, спасибо за приглашение! Давай в другой раз.'][i]
+$('status').textContent='Вставь ответ в чат и нажми «Отправить».'
+show(2)}
+$('vk').onclick=e=>{
+const t=$('reply'),v=t.value.trim()
+if(!v){e.preventDefault();t.focus();return}
+$('vk').href='https://vk.me/whatthename?text='+encodeURIComponent(v)
+function fallback(){t.select();$('status').textContent='Скопируй текст вручную и вставь его в чат.'}
+if(navigator.clipboard)navigator.clipboard.writeText(v).then(()=>$('status').textContent='Ответ скопирован. Если поле в VK пустое, вставь текст и отправь его.',fallback)
+else fallback()
+}
+</script></html>
